@@ -1,10 +1,15 @@
-# **Week One 01/02/2021**
-
+# **Week Two 01/02/2021**
 **First Meeting 01/02/2021**
 In the first meeting we met with our project supervisor Martin Hynes and we discussed some potential project ideas.
 
 In the first week we finalized our project idea and created a UI template so we could get a rough idea of what the app will look like and what features are going to be on the app for user's to use. We also had a look at some different frame works and languages we could use for the mobile app.
 
-# **Week Two 08/02/2021**
+# **Week Three 08/02/2021**
 **Second Meeting 08/02/2021**
 In our second meeting we discussed our project idea and what features we can implement into the mobile application. We decided to use Angular as our framework and potentially use fire-base as our back-end server. We also talked about how we will use GitHub for the development of our project, and we showcased our UI design prototype we created in Week One.
+
+This week we created a wiki on GitHub that we will be updating weekly to keep track of what we have done and plan to do each week. We also created a Project plan describing what frame-work we will use and what type of database we will use for the project.
+
+# **Week Four 15/02/2021**
+**Third Meeting 15/02/2021**
+This week we discussed our project plan we created last week. This week we are going to begin some coding and creating our database for the project. We will start with a simple application that links to the database to make sure everything is working as it should.
