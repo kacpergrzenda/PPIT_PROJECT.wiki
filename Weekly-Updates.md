@@ -13,3 +13,8 @@ This week we created a wiki on GitHub that we will be updating weekly to keep tr
 # **Week Four 15/02/2021**
 **Third Meeting 15/02/2021**
 This week we discussed our project plan we created last week. This week we are going to begin some coding and creating our database for the project. We will start with a simple application that links to the database to make sure everything is working as it should.
+
+# **Week Five 24/02/2021**
+**Fourth Meeting 24/02/2021**
+In today's meeting we just discussed what we done last week and what we are planning on doing this week.
+This week we are planning on creating a log in. We already have a register made that links to our firebase database. Once the user is registered, we will now allow them to log in and when they log in it will bring them to the home page. We will also create a temporary UI just to see what everything looks like when the user is logged in. We will also work on encrypting the passwords.
