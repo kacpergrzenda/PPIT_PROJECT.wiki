@@ -18,3 +18,7 @@ This week we discussed our project plan we created last week. This week we are g
 **Fourth Meeting 24/02/2021**
 In today's meeting we just discussed what we done last week and what we are planning on doing this week.
 This week we are planning on creating a log in. We already have a register made that links to our firebase database. Once the user is registered, we will now allow them to log in and when they log in it will bring them to the home page. We will also create a temporary UI just to see what everything looks like when the user is logged in. We will also work on encrypting the passwords.
+
+# **Week Six 03/03/2021**
+**Fifth Meeting 03/03/2021**
+This week we are going to create a home page. The page can only be accessed once the user is registered and signed in. When the user has access to the home page they will be able to share posts and see other people's posts too. We will also continue using angular material and css to style the website and give it a GUI.
