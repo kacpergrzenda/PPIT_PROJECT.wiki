@@ -22,3 +22,7 @@ This week we are planning on creating a log in. We already have a register made 
 # **Week Six 03/03/2021**
 **Fifth Meeting 03/03/2021**
 This week we are going to create a home page. The page can only be accessed once the user is registered and signed in. When the user has access to the home page they will be able to share posts and see other people's posts too. We will also continue using angular material and css to style the website and give it a GUI.
+
+# **Week Seven 10/03/2021**
+**Sixth Meeting 10/03/2021**
+This week we are going to continue working on the guard for the home page so that a user can't access the home page unless they are signed in with an account. Once the user is signed in, we will try to create their profile page where they can update it and add some information such as their height, weight, and age.
