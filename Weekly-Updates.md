@@ -26,3 +26,12 @@ This week we are going to create a home page. The page can only be accessed once
 # **Week Seven 10/03/2021**
 **Sixth Meeting 10/03/2021**
 This week we are going to continue working on the guard for the home page so that a user can't access the home page unless they are signed in with an account. Once the user is signed in, we will try to create their profile page where they can update it and add some information such as their height, weight, and age.
+
+# **Week Eight 17/03/2021**
+**Seventh Meeting Cancelled 17/03/2021**
+This week we did not hold a meeting as college was closed on Wednesday and that is the day we have our meetings.
+This week we got the guard done so now when a user tries to access the home page of the website it will redirect them too the log in / sign up page because the only way to access the home page is once you are a registered user.
+
+# **Week Nine 24/03/2021**
+**Seventh Meeting 24/03/2021**
+
