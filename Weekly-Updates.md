@@ -34,4 +34,5 @@ This week we got the guard done so now when a user tries to access the home page
 
 # **Week Nine 24/03/2021**
 **Seventh Meeting 24/03/2021**
+Today was our 7th project meeting and our plan for this week is to create a functional Log Out button and we are going to focus on creating a feed where users can post a picture or video with a description.
 
