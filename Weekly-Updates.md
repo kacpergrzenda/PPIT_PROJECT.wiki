@@ -48,6 +48,6 @@ This week we added a feature that once the user posts a post they now have an op
 
 # **Week Thirteen 19/04/2021**
 **9th Meeting 21/04/2021**
-This week we got our application deployed using firebase, this allows anyone to access the website now. We also made came up with a logo and name for the website and added the logo to different pages of the website.
+This week we got our application deployed using firebase, this allows anyone to access the website now. We als came up with a logo and name for the website and added the logo to different pages of the website.
 
 
