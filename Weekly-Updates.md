@@ -42,5 +42,12 @@ This week we are working on creating a home page where user's will be able to po
 # **Week Eleven 07/04/2021**
 This week on the user's profile page we allowed the user to change their profile picture, also as they are registering an account they can choose a profile picture at the beginning and later on when they are signed in and and go to their profile page their profile picture will already be displayed on their profile. When a user is posting a new post they can write a description and upload an image. We have also made a video page where it displays videos and a user has the option to choose their interest on the side and it will only display the videos they are interested in.
 
-# **Week Twelve 14/04/2021**
+# **Week Twelve 12/04/2021**
+**8th Meeting 14/04/2021**
+This week we added a feature that once the user posts a post they now have an option to delete their post. Also on the video page the administrator can also delete a video from that page. Only the administrative account has access to delete videos from the video page. We also added a password reset option so when a user forgets their password they now have the option to reset their password. We also fixed some of the CSS.
+
+# **Week Thirteen 19/04/2021**
+**9th Meeting 21/04/2021**
+This week we got our application deployed using firebase, this allows anyone to access the website now. We also made came up with a logo and name for the website and added the logo to different pages of the website.
+
 
